@@ -1,0 +1,25 @@
+div{
+background-color: blanchedalmond;
+padding: 10%;
+margin-right: 50%;
+}
+
+h1{
+text-align: center;
+background-color: rgb(192, 190, 190);
+
+
+}
+h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+span{
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: red
+}
+body{
+background-color: azure;
+
+}
